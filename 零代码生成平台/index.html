@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoCode - 仿制页面</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* 1. 弥散渐变背景 */
+    .bg-gradient {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 620px;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(220, 252, 231, 0.8) 0%, transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(153, 246, 228, 0.85) 0%, transparent 45%),
+        radial-gradient(circle at 50% 75%, rgba(96, 165, 250, 0.75) 0%, transparent 50%),
+        radial-gradient(circle at 90% 70%, rgba(59, 130, 246, 0.85) 0%, transparent 45%);
+      filter: blur(60px);
+      transform: scale(1.1); /* 防止边缘模糊留白 */
+    }
+
+    /* 2. 噪点纹理叠加 */
+    .bg-noise {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 620px;
+      z-index: -1;
+      opacity: 0.05;
+      background-image: url('data:image/svg+xml,<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)"/></svg>');
+      pointer-events: none;
+    }
+
+    /* 导航栏 */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .logo-icon {
+      width: 28px;
+      height: 28px;
+      background: #000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    nav {
+      display: flex;
+      gap: 32px;
+      font-size: 14px;
+      color: #475569;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #0f172a;
+    }
+
+    .avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    }
+
+    /* Hero 主体区 */
+    .hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 36px;
+      letter-spacing: 0.5px;
+    }
+
+    /* 输入框卡片 */
+    .prompt-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border-radius: 24px;
+      padding: 20px 24px;
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.05),
+                  0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+      text-align: left;
+      position: relative;
+    }
+
+    .prompt-input {
+      width: 100%;
+      height: 100px;
+      border: none;
+      outline: none;
+      background: transparent;
+      resize: none;
+      font-size: 15px;
+      color: #334155;
+    }
+
+    .prompt-input::placeholder {
+      color: #94a3b8;
+    }
+
+    .prompt-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .action-buttons {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      color: #475569;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-submit {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      border: none;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* 快捷推荐标签 */
+    .quick-tags {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    .tag-chip {
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(8px);
+      padding: 8px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      color: #334155;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+
+    /* 案例广场区域 */
+    .cases-section {
+      margin-top: 60px;
+      background: #ffffff;
+      border-radius: 32px 32px 0 0;
+      padding: 40px 60px;
+      min-height: 400px;
+      box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.02);
+    }
+
+    .section-header {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+    }
+
+    .tab {
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      color: #64748b;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .tab.active {
+      background: #0f172a;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 背景弥散渐变 + 噪点 -->
+  <div class="bg-gradient"></div>
+  <div class="bg-noise"></div>
+
+  <!-- 顶部导航 -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-icon">🐱</div>
+      <span>NoCode</span>
+    </div>
+    <nav>
+      <a href="#">使用文档</a>
+      <a href="#">交流社区</a>
+      <a href="#">更多产品</a>
+    </nav>
+    <div class="avatar"></div>
+  </header>
+
+  <!-- Hero 区域 -->
+  <main class="hero">
+    <h1>一句话 <span style="font-size: 28px;">🐱</span> 呈所想</h1>
+    <p class="hero-subtitle">与 AI 对话轻松创建应用和网站</p>
+
+    <!-- 核心输入框 -->
+    <div class="prompt-card">
+      <textarea class="prompt-input" placeholder="使用 NoCode 创建一个产品原型，用于……"></textarea>
+      <div class="prompt-actions">
+        <div class="action-buttons">
+          <button class="btn-secondary">📎 上传</button>
+          <button class="btn-secondary">🪄 优化</button>
+        </div>
+        <button class="btn-submit">↑</button>
+      </div>
+    </div>
+
+    <!-- 推荐标签列表 -->
+    <div class="quick-tags">
+      <div class="tag-chip">波普风电商页面</div>
+      <div class="tag-chip">企业网站</div>
+      <div class="tag-chip">电商运营后台</div>
+      <div class="tag-chip">暗黑话题社区</div>
+    </div>
+  </main>
+
+  <!-- 底部案例广场 -->
+  <section class="cases-section">
+    <h2 class="section-header">案例广场</h2>
+    <div class="tabs">
+      <div class="tab active">全部</div>
+      <div class="tab">工具</div>
+      <div class="tab">网站</div>
+      <div class="tab">数据分析</div>
+      <div class="tab">活动页面</div>
+      <div class="tab">管理平台</div>
+      <div class="tab">用户应用</div>
+      <div class="tab">个人管理</div>
+      <div class="tab">游戏</div>
+    </div>
+  </section>
+
+</body>
+</html>
