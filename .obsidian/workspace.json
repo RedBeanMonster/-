@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "701091446696b009",
+        "id": "01318b2a1f2e6d0b",
         "type": "tabs",
         "children": [
           {
-            "id": "1e02527068115574",
+            "id": "8ad820af6331b36d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "minipal/实验记录.md",
-                "mode": "source",
-                "source": false
+                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
+                "mode": "preview",
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "实验记录"
-            }
-          },
-          {
-            "id": "9019b3a9801131af",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TODO List.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TODO List"
+              "title": "template-cn"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -56,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "byCreatedTime",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -114,13 +99,13 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TODO List.md",
+                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": false,
+                "backlinkCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
@@ -133,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -175,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -183,11 +170,13 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,13 +189,33 @@
       "bases:新建数据库": false
     }
   },
-  "active": "9019b3a9801131af",
+  "active": "8ad820af6331b36d",
   "lastOpenFiles": [
-    "minipal/TODO List.md",
-    "零代码生成平台/TODO list.md",
-    "零代码生成平台/resume_全量.md",
+    "template-cn.md",
+    "template-cn.pdf",
+    "lapis-cv-obsidian-v2.0/template-cn.md",
+    "迷你玩实习证明.pdf",
+    "实习证明-（电子签）_北京飞书科技有限公司.pdf",
+    "联想实习证明.pdf",
+    "SR2026060500002_sign(1).pdf",
+    "劳务协议-实习生.pdf",
     "零代码生成平台/resume_精选.md",
     "零代码生成平台/resume_notes.md",
+    "零代码生成平台/resume_全量.md",
+    "零代码生成平台/QQ截图20260812211536.png",
+    "lapis-cv-obsidian-v2.0/resource/d63a80f9f6536bd0ccd89f557b694e8f.jpg",
+    "lapis-cv-obsidian-v2.0/resource",
+    "minipal/简历.md",
+    "Lenovo/简历.md",
+    "lapis-cv-obsidian-v2.0/template-en.md",
+    "lapis-cv-obsidian-v2.0/未命名.md",
+    "lapis-cv-obsidian-v2.0",
+    "lapis-cv-serif 1.css",
+    "appearance 1.json",
+    "零代码生成平台/TODO list.md",
+    "TODO List.md",
+    "notes.md",
+    "minipal/TODO List.md",
     "minipal/实验记录.md",
     "minipal/bug记录.md",
     "minipal/prompt.md",
@@ -218,22 +227,9 @@
     "minipal/resource/开发日志/屏幕截图 2026-08-16 012343 1.png",
     "minipal/resource/开发日志/屏幕截图 2026-08-16 012343.png",
     "minipal/resource/开发日志/屏幕截图 2026-08-16 072133.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 072103.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 071946.png",
     "零代码生成平台/项目展示.md",
-    "minipal/resource/开发日志",
-    "minipal/resource/新建文件夹",
-    "minipal/resource",
-    "minipal/新建文件夹",
-    "零代码生成平台/resource",
-    "claude code/源码解析.md",
-    "TODO List.md",
-    "claude code/resource/I2nbUIsjIpnyJlzt.jpg.crdownload",
-    "claude code/resource/nW7mVgmgEvCL3jLV.jpg.crdownload",
-    "claude code/resource/599BibgvjoUEn8Ya.jpg.crdownload",
-    "claude code/resource/uYhWJIctB5SqeAWs.jpg.crdownload",
-    "claude code/resource/K37Ytm3ang7dUN6T.jpg.crdownload",
+    "agent questions/claude code/源码解析.md",
     "agent questions/FAQ.md",
-    "claude code/FAQ.md"
+    "agent questions/claude code/FAQ.md"
   ]
 }
