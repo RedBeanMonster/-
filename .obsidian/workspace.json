@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "01318b2a1f2e6d0b",
+        "id": "d31d93abfd2489ad",
         "type": "tabs",
         "children": [
           {
-            "id": "8ad820af6331b36d",
+            "id": "bef3ef5b68ee43bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
-                "mode": "preview",
-                "source": true
+                "file": "minipal/简历要点.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "template-cn"
+              "title": "简历要点"
             }
           }
         ]
@@ -99,9 +99,9 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
-                "collapseAll": false,
-                "extraContext": false,
+                "file": "minipal/简历要点.md",
+                "collapseAll": true,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
+                "file": "lapis-cv-obsidian-v2.0/万柯睿_0820__脱敏.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,9 +161,9 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "lapis-cv-obsidian-v2.0/template-cn.md",
-                "followCursor": false,
-                "showSearch": false,
+                "file": "minipal/简历要点.md",
+                "followCursor": true,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
@@ -175,8 +175,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,47 +188,53 @@
       "bases:新建数据库": false
     }
   },
-  "active": "8ad820af6331b36d",
+  "active": "bef3ef5b68ee43bb",
   "lastOpenFiles": [
-    "template-cn.md",
-    "template-cn.pdf",
-    "lapis-cv-obsidian-v2.0/template-cn.md",
-    "迷你玩实习证明.pdf",
-    "实习证明-（电子签）_北京飞书科技有限公司.pdf",
-    "联想实习证明.pdf",
-    "SR2026060500002_sign(1).pdf",
-    "劳务协议-实习生.pdf",
-    "零代码生成平台/resume_精选.md",
-    "零代码生成平台/resume_notes.md",
-    "零代码生成平台/resume_全量.md",
-    "零代码生成平台/QQ截图20260812211536.png",
-    "lapis-cv-obsidian-v2.0/resource/d63a80f9f6536bd0ccd89f557b694e8f.jpg",
-    "lapis-cv-obsidian-v2.0/resource",
-    "minipal/简历.md",
-    "Lenovo/简历.md",
-    "lapis-cv-obsidian-v2.0/template-en.md",
-    "lapis-cv-obsidian-v2.0/未命名.md",
-    "lapis-cv-obsidian-v2.0",
-    "lapis-cv-serif 1.css",
-    "appearance 1.json",
+    "简历要点模板.md",
+    "minipal/简历要点.md",
+    "零代码生成平台/简历要点.md",
+    "零代码生成平台/FAQ.md",
     "零代码生成平台/TODO list.md",
-    "TODO List.md",
+    "万柯睿_0825.pdf",
+    "零代码生成平台/resource/ScreenShot_2026-08-30_030904_117.png",
+    "零代码生成平台/resource/ScreenShot_2026-08-30_030633_492.png",
+    "零代码生成平台/resource/ScreenShot_2026-08-30_030352_559.png",
+    "lapis-cv-obsidian-v2.0/万柯睿_0825.md",
+    "minipal/简历.md",
+    "零代码生成平台/resume_notes.md",
+    "零代码生成平台/项目展示.md",
+    "零代码生成平台/resource/ScreenShot_2026-08-30_005712_744.png",
+    "minipal/FAQ.md",
+    "零代码生成平台/resource/QQ截图20260812012827.png",
+    "零代码生成平台/resource/QQ截图20260812211536.png",
+    "零代码生成平台/resume_全量.md",
+    "零代码生成平台/resume_精选.md",
+    "lapis-cv-obsidian-v2.0/万柯睿_0820__脱敏.md",
+    "万柯睿_0823.pdf",
+    "万柯睿_0820__脱敏.pdf",
+    "联想实习证明.pdf",
+    "template-cn.pdf",
+    "万柯睿_0820.pdf",
+    "others/双非本后端简历求批评_1_渴望搬砖_来自小红书网页版.jpg",
+    "others/简历投稿测评：怎么写好coding agent和RAG_1_红枫_来自小红书网页版.jpg",
+    "minipal/prompt.md",
+    "Lenovo/FAQ.md",
+    "lapis-cv-obsidian-v2.0/template-en.md",
+    "agent questions/claude code/源码解析.md",
+    "agent questions/claude code/FAQ.md",
     "notes.md",
+    "Lenovo/简历.md",
+    "Lenovo/resource/log-viewer-ctf.png",
+    "Lenovo/resource/log-viewer-ctf.png.crdownload",
+    "Lenovo/resource/log-viewer-simpleqa.png",
+    "Lenovo/resource/log-viewer-simpleqa.png.crdownload",
+    "Lenovo/resource",
+    "Lenovo/新建文件夹",
+    "template-cn.md",
+    "lapis-cv-obsidian-v2.0/未命名.md",
+    "TODO List.md",
     "minipal/TODO List.md",
     "minipal/实验记录.md",
-    "minipal/bug记录.md",
-    "minipal/prompt.md",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 080248.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 075600.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 072259.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 071910.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 012845.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 012343 1.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 012343.png",
-    "minipal/resource/开发日志/屏幕截图 2026-08-16 072133.png",
-    "零代码生成平台/项目展示.md",
-    "agent questions/claude code/源码解析.md",
-    "agent questions/FAQ.md",
-    "agent questions/claude code/FAQ.md"
+    "minipal/bug记录.md"
   ]
 }
