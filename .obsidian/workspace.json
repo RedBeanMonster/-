@@ -11,14 +11,17 @@
             "id": "bef3ef5b68ee43bb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "minipal/简历要点.md",
-                "mode": "source",
-                "source": false
+                "file": "未命名.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "简历要点"
+              "icon": "lucide-layout-dashboard",
+              "title": "未命名"
             }
           }
         ]
@@ -83,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 404.8333435058594
+    "width": 230.16668701171875
   },
   "right": {
     "id": "a8169356db9b16b9",
@@ -161,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "minipal/简历要点.md",
+                "file": "未命名.canvas",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -190,51 +193,52 @@
   },
   "active": "bef3ef5b68ee43bb",
   "lastOpenFiles": [
-    "简历要点模板.md",
-    "minipal/简历要点.md",
-    "零代码生成平台/简历要点.md",
-    "零代码生成平台/FAQ.md",
-    "零代码生成平台/TODO list.md",
+    "others/28届后端_agent简历求拷打_1_Calma666_来自小红书网页版.jpg",
+    "2026-09-06.md",
+    "未命名.canvas",
+    "未命名.md",
+    "未命名",
+    "万柯睿_0905.pdf",
+    "lapis-cv-obsidian-v2.0/万柯睿_0820__脱敏.md",
+    "minipal/开发日志.md",
+    "零代码生成平台/项目要点.md",
+    "零代码生成平台/简历要点_模板.md",
+    "Lenovo/项目要点.md",
     "万柯睿_0825.pdf",
-    "零代码生成平台/resource/ScreenShot_2026-08-30_030904_117.png",
-    "零代码生成平台/resource/ScreenShot_2026-08-30_030633_492.png",
-    "零代码生成平台/resource/ScreenShot_2026-08-30_030352_559.png",
-    "lapis-cv-obsidian-v2.0/万柯睿_0825.md",
-    "minipal/简历.md",
-    "零代码生成平台/resume_notes.md",
-    "零代码生成平台/项目展示.md",
-    "零代码生成平台/resource/ScreenShot_2026-08-30_005712_744.png",
     "minipal/FAQ.md",
-    "零代码生成平台/resource/QQ截图20260812012827.png",
-    "零代码生成平台/resource/QQ截图20260812211536.png",
+    "劳务协议-实习生.pdf",
+    "阻塞点.md",
+    "minipal/简历.md",
+    "零代码生成平台/项目展示.md",
+    "零代码生成平台/TODO list.md",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 012750.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 012334.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 012224.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 012143.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 011850.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 011803.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 011715.png",
+    "minipal/resource/开发日志/屏幕截图 2026-08-17 011707.png",
+    "零代码生成平台/resource/ScreenShot_2026-09-02_084023_351.png",
+    "零代码生成平台/resource/ScreenShot_2026-09-02_083815_908.png",
+    "Lenovo/简历.md",
+    "lapis-cv-obsidian-v2.0/万柯睿_0905.md",
+    "简历要点模板.md",
+    "零代码生成平台/resume_notes.md",
     "零代码生成平台/resume_全量.md",
     "零代码生成平台/resume_精选.md",
-    "lapis-cv-obsidian-v2.0/万柯睿_0820__脱敏.md",
     "万柯睿_0823.pdf",
     "万柯睿_0820__脱敏.pdf",
     "联想实习证明.pdf",
     "template-cn.pdf",
     "万柯睿_0820.pdf",
-    "others/双非本后端简历求批评_1_渴望搬砖_来自小红书网页版.jpg",
-    "others/简历投稿测评：怎么写好coding agent和RAG_1_红枫_来自小红书网页版.jpg",
     "minipal/prompt.md",
-    "Lenovo/FAQ.md",
     "lapis-cv-obsidian-v2.0/template-en.md",
     "agent questions/claude code/源码解析.md",
     "agent questions/claude code/FAQ.md",
     "notes.md",
-    "Lenovo/简历.md",
-    "Lenovo/resource/log-viewer-ctf.png",
     "Lenovo/resource/log-viewer-ctf.png.crdownload",
-    "Lenovo/resource/log-viewer-simpleqa.png",
-    "Lenovo/resource/log-viewer-simpleqa.png.crdownload",
-    "Lenovo/resource",
-    "Lenovo/新建文件夹",
     "template-cn.md",
-    "lapis-cv-obsidian-v2.0/未命名.md",
-    "TODO List.md",
-    "minipal/TODO List.md",
-    "minipal/实验记录.md",
-    "minipal/bug记录.md"
+    "lapis-cv-obsidian-v2.0/未命名.md"
   ]
 }
